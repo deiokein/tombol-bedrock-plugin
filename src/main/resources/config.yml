@@ -1,0 +1,21 @@
+# Item yang dipegang untuk membuka menu
+item:
+  material: COMPASS
+  nama: "Menu Tombol"
+  slot-default: 9   # slot hotbar 1-9
+
+# Daftar tombol. "perintah" ditulis tanpa "/" dan dijalankan atas nama pemain.
+# "izin" boleh dikosongkan. Sesuaikan perintah dengan plugin di server Anda.
+tombol:
+  spawn:
+    nama: "Spawn"
+    perintah: "spawn"
+    izin: ""
+  home:
+    nama: "Home"
+    perintah: "home"
+    izin: ""
+  tpa:
+    nama: "Daftar Pemain"
+    perintah: "list"
+    izin: ""

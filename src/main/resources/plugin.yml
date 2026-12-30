@@ -1,0 +1,11 @@
+name: TombolBedrock
+version: 1.0.0
+main: id.tombolbedrock.TombolBedrock
+api-version: '1.21'
+depend: [floodgate]
+commands:
+  tombol:
+    description: Buka menu tombol (khusus pemain Bedrock)
+permissions:
+  tombolbedrock.reload:
+    default: op
